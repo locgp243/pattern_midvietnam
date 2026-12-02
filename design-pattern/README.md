@@ -44,13 +44,13 @@ font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif;
 
 | Token | Giá trị | Dùng cho |
 | --- | --- | --- |
-| `--blue` | `#0875e1` | CTA, liên kết, trạng thái chọn |
-| `--blue-bright` | `#168bff` | Hover, gradient, đồ họa |
-| `--navy` | `#082b65` | Tiêu đề, nền top header |
-| `--ink` | `#102b53` | Nội dung chính |
-| `--muted` | `#5b6d84` | Nội dung phụ |
-| `--surface` | `#f2f7fd` | Nền section xen kẽ |
-| `--line` | `#e3ebf5` | Viền và đường phân cách |
+| `--blue` | `#075db5` | CTA, liên kết, trạng thái chọn |
+| `--blue-bright` | `#0d66c2` | Hover, đồ họa kỹ thuật |
+| `--navy` | `#0b2545` | Tiêu đề, nền top header |
+| `--ink` | `#0f172a` | Nội dung chính |
+| `--muted` | `#475569` | Nội dung phụ |
+| `--surface` | `#f5f8fc` | Nền section xen kẽ |
+| `--line` | `#d6e0eb` | Viền và đường phân cách |
 | `--white` | `#ffffff` | Nền card, chữ trên nền đậm |
 | `--success` | `#0ca76d` | Trạng thái hoạt động |
 
@@ -60,7 +60,7 @@ Thang khoảng cách: `4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 64 / 80 / 96px
 
 | Thành phần | Quy chuẩn |
 | --- | --- |
-| Container nội dung | Tối đa `1160px`, padding ngang desktop `24px` |
+| Container nội dung | Tối đa `1280px`, padding ngang desktop `48px` |
 | Container header | Tối đa `1520px`, padding ngang `32px` |
 | Section desktop | Padding dọc `80–96px` |
 | Section tablet | Padding dọc `64px` |
@@ -101,12 +101,12 @@ Viền mặc định là `1px solid var(--line)`. Focus bàn phím dùng outline
 
 ### Main header
 
-- Thanh trắng bo tròn dạng pill, có viền xám nhạt.
+- Thanh trắng phẳng, có đường phân cách mảnh và trạng thái sticky rõ ràng.
 - Chia ba vùng: **logo | navigation | CTA**.
-- Desktop: `220px minmax(0, 1fr) 145px`, khoảng cách cột `16px`.
+- Desktop: `220px minmax(0, 1fr) 170px`, khoảng cách cột `16px`.
 - Logo dùng `img/logo.webp`, cao `52px`; không thêm chữ HTML bên cạnh.
 - Nav cỡ `15px`, weight `500`, khoảng cách mục `14–20px`. Mục active màu xanh, weight `700`.
-- CTA “Tư vấn báo giá” ở cột riêng, cỡ `14px`, cao tối thiểu `42px`.
+- CTA “Nhận tư vấn & báo giá” ở cột riêng, cỡ `15px`, cao tối thiểu `48px`, radius `8px`.
 - Dưới `1240px`, nav chuyển thành menu ba gạch. Không giảm cỡ chữ để cố giữ một hàng.
 - Khi cuộn quá `24px`, thanh dùng nền trắng mờ và `backdrop-filter`.
 

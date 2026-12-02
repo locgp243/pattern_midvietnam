@@ -1,5 +1,16 @@
 # Trang Giới thiệu — MID Việt Nam
 
+## Cập nhật Transport Journey
+
+Timeline dạng lưới cũ đã được thay tại đúng vị trí bằng `Transport Journey — Hành trình phát triển`. Component giữ nguyên tám mốc mẫu 2017–2026 từ giao diện hiện tại theo yêu cầu chủ dự án.
+
+- Desktop: SVG road chữ S, card xen kẽ hai bên.
+- Mobile: road riêng bên trái, card một cột bên phải.
+- Truck bám SVG path theo scroll bằng `getPointAtLength()` và xoay theo tiếp tuyến.
+- Road progress, trạng thái `visited`/`active`, resize và initial-load-in-section được xử lý trong `script.js`.
+- Không JavaScript và reduced motion vẫn hiển thị toàn bộ nội dung lịch sử.
+- Dữ liệu mốc hiện là dữ liệu demo do chủ dự án yêu cầu giữ lại; cần xác minh trước production.
+
 Tài liệu này mô tả cấu trúc, style và dữ liệu của `../about.html`. Trang sử dụng chung `../styles.css`, `../script.js`, header và footer với trang chủ; `../about.css` chỉ chứa layout dành riêng cho nội dung giới thiệu.
 
 ## Nguyên tắc dùng chung
